@@ -1,16 +1,22 @@
-## Hi there 👋
+# Howdy, I'm CosmicGomez
 
-<!--
-**CosmicGomez/CosmicGomez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · conversational Serbian
 
-Here are some ideas to get you started:
+> Morning 👋 Test automation engineer — Swift — baking bread ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+`TypeScript & React` · `C` · `Kotlin` · `Perl` · `Python & SQL` · `Python & Django` · `Bash`.
+
+**What are you interested in?**
+Mostly web performance and clean code.
+
+**What do you do?**
+I'm a machine learning engineer. First, solve the problem. Then write the code. Based in Durban, South Africa.
+
+**What are you working on right now?**
+Exploring self-hosting; Around Durban, South Africa.
+
+**What do you do outside of code?**
+Loves reading. A firm believer in good documentation.
+
+_Cheers!_
